@@ -1,0 +1,2 @@
+# staticwebsite
+hosting static website
